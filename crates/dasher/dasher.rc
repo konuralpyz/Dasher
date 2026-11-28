@@ -1,0 +1,20 @@
+#pragma code_page(65001)
+1 24 "app.manifest"
+1 ICON "assets/dasher.ico"
+
+// Stil: WS_POPUP | WS_CAPTION | WS_SYSMENU | DS_MODALFRAME | DS_SHELLFONT | DS_CENTER
+101 DIALOGEX 0, 0, 260, 96
+STYLE 0x80C808C8
+CAPTION "Dasher"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT "Ad", -1, 10, 13, 42, 9
+    EDITTEXT 1001, 56, 10, 194, 14, 0x80
+    LTEXT "Klasör", 1006, 10, 33, 42, 9
+    EDITTEXT 1002, 56, 30, 146, 14, 0x80
+    PUSHBUTTON "Seç…", 1003, 206, 30, 44, 14
+    LTEXT "Komut", 1004, 10, 53, 42, 9
+    EDITTEXT 1005, 56, 50, 194, 14, 0x80
+    DEFPUSHBUTTON "Tamam", 1, 146, 74, 50, 14
+    PUSHBUTTON "İptal", 2, 200, 74, 50, 14
+END
